@@ -1,4 +1,4 @@
-# Hi there 👋
+# Hi, I'm Pawan Kumar 👋
 
 ### Data Analyst · I turn messy data into clear dashboards and business decisions
 
