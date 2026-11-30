@@ -4,6 +4,8 @@
 
 🔍 **SQL** · 📊 **Excel** · 🐍 **Python (pandas)** · 📈 **Power BI**
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pawankumar-data-analyst/)
+
 I enjoy the full analytics workflow: cleaning raw exports, finding the story in the numbers, and presenting it in dashboards that non-technical people can actually use.
 
 ---
@@ -28,4 +30,5 @@ I enjoy the full analytics workflow: cleaning raw exports, finding the story in 
 - **Power BI:** data modelling (star schema), DAX time intelligence, interactive reports
 
 ## 💼 Open to work
-Available for **freelance dashboards, data cleaning and reporting projects**. Feel free to reach out through GitHub.
+Available for **freelance dashboards, data cleaning and reporting projects**.
+📩 Message me on **[LinkedIn](https://www.linkedin.com/in/pawankumar-data-analyst/)**. I usually reply within a day.
