@@ -1,41 +1,40 @@
-# Hi, I'm Pawan Kumar 👋
+## Hi, I'm Pawan Kumar
 
-### Data Analyst · I turn messy data into clear dashboards and business decisions
+I'm a data analyst. Most of my work is taking messy exports – sales, marketing, finance, subscriptions – and
+turning them into reports and dashboards that people actually use to make decisions.
 
-🔍 **SQL** · 📊 **Excel** · 🐍 **Python (pandas)** · 📈 **Power BI**
+**SQL · Excel · Power BI · Python (pandas)**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pawankumar-data-analyst/)
+[LinkedIn](https://www.linkedin.com/in/pawankumar-data-analyst/) · [Portfolio site](https://pawan-data-analyst.netlify.app/)
 
-I enjoy the full analytics workflow: cleaning raw exports, finding the story in the numbers, and presenting it in dashboards that non-technical people can actually use.
+### Projects
 
----
+Each one starts from a business question. The datasets are generated to look like the real thing (no
+client data), and every number in the READMEs comes from the code in the repo.
 
-## 🚀 Featured projects
-
-| Project | Business question | Key result | Tools |
+| Project | Question | What I found / built | Tools |
 |---|---|---|---|
-| **[Retail Sales Analytics](https://github.com/pawan935/retail-sales-analytics)** ⭐ | Where is profit leaking? | 30% discounts cut margin from 34% to 4.5% | Python, SQL, Excel, Power BI |
-| **[Marketing ROI Dashboard](https://github.com/pawan935/marketing-roi-dashboard)** ⭐ | Which ad channels pay back? | Same budget re-allocated: **+7.9% revenue** | SQL, SciPy, Streamlit, Plotly |
-| **[Automated Reporting Pipeline](https://github.com/pawan935/automated-reporting-pipeline)** ⭐ | Can the weekly report build itself? | Validates, loads and builds the Excel report in seconds | Python ETL, SQLite, openpyxl, pytest, CI |
-| **[A/B Test Analysis](https://github.com/pawan935/ab-test-analysis)** | Should we ship the new checkout? | +8.5% conversion (p = 0.026), driven by mobile | SciPy, statsmodels, Bayesian |
-| **[Customer Segmentation & Churn](https://github.com/pawan935/customer-segmentation-rfm)** | Who are our best customers, and who is leaving? | Churn model AUC 0.89; $228K revenue at risk identified | scikit-learn, K-Means, RFM |
-| **[Sales Forecasting](https://github.com/pawan935/sales-forecasting)** | How much will we sell, and what stock do we need? | 5.7% MAPE (57% better than baseline) + inventory plan | statsmodels, SARIMAX, Holt-Winters |
-| **[E-commerce Analytics](https://github.com/pawan935/EcommerceAnalytics)** | End-to-end e-commerce analysis | SQL Server → Python → Power BI | T-SQL, Python, Power BI |
-| **[Fraud Detection](https://github.com/pawan935/fraud_detection_project)** | Can we flag fraudulent transactions? | Imbalanced classification with SMOTE | scikit-learn, XGBoost |
-| **[SQL Sales Analysis](https://github.com/pawan935/sql-sales-analysis)** · **[E-commerce SQL](https://github.com/pawan935/ecommerce-sql-portfolio)** | Business questions in SQL | Schema design and insight queries | SQL |
+| [SaaS metrics in SQL](https://github.com/pawan935/saas-metrics-sql) | Why is growth slowing when sign-ups are at a record high? | NRR is only 71% – a Jan price rise cost more in churn than it added; activated trials convert 5x better | SQL (CTEs, window functions), SQLite |
+| [Budget vs actual pack in Excel](https://github.com/pawan935/fpa-budget-vs-actual-excel) | Month-end P&L for a 6-café chain | Drop-down driven pack, all formulas; one branch explains half the YTD EBITDA gap | Excel (SUMIFS, tables, data validation, VBA) |
+| [Agency client reports](https://github.com/pawan935/agency-client-report-automation) | Can monthly client reports build themselves? | One command → a PDF per client from GA4 + Google Ads + Meta exports; flags broken tracking | Python, ReportLab, pytest, GitHub Actions |
+| [Retail sales analytics](https://github.com/pawan935/retail-sales-analytics) | Where is profit leaking? | 30% discounts cut margin from 34% to 4.5% | Python, SQL, Excel, Power BI |
+| [Marketing ROI](https://github.com/pawan935/marketing-roi-dashboard) | Which ad channels pay back? | Same budget re-allocated: +7.9% revenue | SQL, SciPy, Streamlit |
+| [A/B test analysis](https://github.com/pawan935/ab-test-analysis) | Should we ship the new checkout? | +8.5% conversion (p = 0.026), driven by mobile | SciPy, statsmodels |
+| [Customer segmentation & churn](https://github.com/pawan935/customer-segmentation-rfm) | Who are the best customers, and who's leaving? | Churn model AUC 0.89, $228K revenue at risk | scikit-learn, RFM |
+| [Sales forecasting](https://github.com/pawan935/sales-forecasting) | How much will we sell, and what stock do we need? | 5.7% MAPE + inventory plan | statsmodels |
+| [Automated reporting pipeline](https://github.com/pawan935/automated-reporting-pipeline) | Can the weekly report build itself? | Validated ETL into SQLite + Excel report | Python, pytest, CI |
 
----
+Older work: [E-commerce analytics (SQL Server + Power BI)](https://github.com/pawan935/EcommerceAnalytics) ·
+[Fraud detection](https://github.com/pawan935/fraud_detection_project) ·
+[SQL sales analysis](https://github.com/pawan935/sql-sales-analysis)
 
-## 🛠️ Skills
+### What I work with
 
-- **SQL:** joins, CTEs, window functions (`RANK`, `LAG`, `NTILE`), cohort and retention analysis
-- **Excel:** SUMIFS, XLOOKUP/INDEX-MATCH, pivot tables, Power Query, interactive dashboards, automated reports
-- **Power BI:** data modelling (star schema), DAX time intelligence, interactive reports
-- **Python:** pandas, data cleaning pipelines, matplotlib/Plotly, Streamlit dashboards
-- **Statistics:** A/B testing, confidence intervals, power analysis, Bayesian inference
-- **Machine learning:** clustering (K-Means), classification (logistic regression, random forest, XGBoost), forecasting (SARIMAX, Holt-Winters)
-- **Engineering:** ETL pipelines, data validation, automated testing (pytest), GitHub Actions CI
+- **SQL** – CTEs, window functions, cohort/retention, MRR bridges, data quality checks
+- **Excel** – SUMIFS over tables, INDEX/MATCH, Power Query, data validation, conditional formatting, VBA
+- **Power BI** – star schemas, DAX time intelligence, row-level security
+- **Python** – pandas, matplotlib, report automation, pytest
+- **Stats** – A/B tests, forecasting, clustering
 
-## 💼 Open to work
-Available for **freelance dashboards, data cleaning and reporting projects**.
-📩 Message me on **[LinkedIn](https://www.linkedin.com/in/pawankumar-data-analyst/)**. I usually reply within a day.
+I take on freelance work: dashboards, monthly reporting, data clean-up, and automating reports that are
+currently built by hand. The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/pawankumar-data-analyst/).
